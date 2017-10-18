@@ -1,9 +1,9 @@
 Welcome to the LondonLandmarks wiki!
 This includes the detailed implementation of the project.
-1st Screen -: **Choose an Option **
+1st Screen -: **Choose an Option**
 Here user can Opt the option to navigate to different sections of the app.
 
-2nd Screen -: **Landmark Screen **
+2nd Screen -: **Landmark Screen**
 This screen is fetched from firebase with the landmark node sample as -:
  "id-1" : {
       "address" : "London SW1A 0AA",
