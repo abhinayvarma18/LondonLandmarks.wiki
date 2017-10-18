@@ -10,10 +10,10 @@ Here user can Opt the option to navigate to different sections of the app.
 This screen is fetched from firebase with the landmark node sample as -:
 ` "id-1" : {`
       `-"address" : "London SW1A 0AA",`
-      `-"coordinates" : "51.500729,-0.124625",`
-      `-"descriptionText" : "",`
-      `-"image_url" : "",`
-      `-"title" : "Big Ben"`
+      -`"coordinates" : "51.500729,-0.124625",`
+      -`"descriptionText" : "",`
+      -`"image_url" : "",`
+      -`"title" : "Big Ben"`
     `}`
 App model follows the same structure above as well.
 
