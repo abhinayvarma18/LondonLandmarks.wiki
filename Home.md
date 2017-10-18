@@ -9,12 +9,12 @@ Here user can Opt the option to navigate to different sections of the app.
 **2nd Screen (Landmark Screen)**
 This screen is fetched from firebase with the landmark node sample as -:
 ` "id-1" : {`
-      `-"address" : "London SW1A 0AA",`
-      -`"coordinates" : "51.500729,-0.124625",`
-      -`"descriptionText" : "",`
-      -`"image_url" : "",`
-      -`"title" : "Big Ben"`
-    `}`
+      .`"address" : "London SW1A 0AA",`
+      .`"coordinates" : "51.500729,-0.124625",`
+      .`"descriptionText" : "",`
+      .`"image_url" : "",`
+      .`"title" : "Big Ben"`
+    .`}`
 App model follows the same structure above as well.
 
 **3rd Screen (Detail of a landmark)**  Description is shown along with the map of the landmark. On click of Directions one custom controller is created to see the suggested places related to the landmark.
